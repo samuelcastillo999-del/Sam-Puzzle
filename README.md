@@ -1,28 +1,19 @@
-# SAM PUZZLE INFINIX
+# 🧩 SAM PUZZLE INFINIX
 
-Aplicación Flutter con cuatro modalidades de puzzle.
+Aplicación de entretenimiento desarrollada en **Flutter** que reúne cuatro modalidades clásicas de puzzle en un solo lugar, con diseño adaptable y guardado automático.
 
-## Versión 0.2.0
+---
 
-Esta actualización inicial conserva las claves de progreso existentes en `SharedPreferences` y añade:
+## ✨ Novedades de la Versión 0.2.0
 
-- Identidad visual inicial SAM PUZZLE INFINIX.
-- Acceso a una pantalla de configuración.
-- Preferencia de tema claro/oscuro/automático persistida.
-- Selección de fotografías desde la galería para el modo Rompecabezas.
-- Tableros de imagen 3×3 y 4×4.
-- Límite local de tres selecciones de fotografías por día para el modo gratuito.
-- Corrección del doble conteo de movimientos en las modalidades existentes.
+Esta actualización conserva las claves de progreso existentes en `SharedPreferences` e incorpora las siguientes mejoras:
 
-## Importante: funciones pendientes
+* **Nueva identidad visual:** Diseño inicial renovado bajo la marca *SAM PUZZLE INFINIX*.
+* **Pantalla de configuración:** Nuevo menú dedicado para personalizar la experiencia.
+* **Temas visuales:** Soporte persistente para modo claro, oscuro y automático según el sistema.
+* **Rompecabezas personalizado:** Posibilidad de elegir fotografías desde la galería del dispositivo.
+* **Nuevos tamaños de tablero:** Tableros de imagen disponibles en cuadrículas de **3×3** y **4×4**.
+* **Control de uso diario:** Límite local de 3 selecciones de fotografías por día para el modo gratuito.
+* **Corrección de errores:** Solución al doble conteo de movimientos en las modalidades anteriores.
 
-La pantalla y los límites Premium son una primera base. Esta versión todavía no incluye facturación de Google Play, validación de suscripción/compra, anuncios AdMob ni colecciones de imágenes predeterminadas. Los tableros 5×5 y 6×6 muestran el aviso Premium, pero el desbloqueo real requiere integrar y validar compras. El contador diario es local y no debe considerarse un control antifraude para una versión comercial.
-
-## Compilar
-
-```bash
-flutter pub get
-flutter build apk --release
-```
-
-El flujo de GitHub Actions del repositorio también genera la plataforma Android si no está incluida en el ZIP.
+---
